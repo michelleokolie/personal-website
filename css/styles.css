@@ -78,12 +78,8 @@ h1, h2, h3 { margin: 0; font-family: var(--font-heading); }
 .btn-primary:hover { background: var(--color-accent-600); color: var(--color-bg); }
 .btn-secondary:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); color: var(--color-text); }
 
-/* — duotone image treatment — */
+/* — travel photo treatment — */
 .duotone { position: relative; overflow: hidden; background: var(--color-neutral-100); }
-.duotone::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: var(--color-accent); mix-blend-mode: color;
-}
 .duotone img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* — travel-photo placeholders (until real photos are dropped in) — */
