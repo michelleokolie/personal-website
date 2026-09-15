@@ -77,8 +77,14 @@
     paint();
   }
 
+  function initYear() {
+    var target = document.querySelector('[data-year]');
+    if (target) target.textContent = new Date().getFullYear();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initReveal();
     initNavSpy();
+    initYear();
   });
 })();

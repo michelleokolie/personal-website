@@ -198,8 +198,6 @@ main {
   font-family: var(--font-heading); font-weight: 500;
   font-size: clamp(24px, 3vw, 36px); line-height: 1.2; max-width: 30ch; margin: 0;
 }
-.now-updated { font-size: 16px; line-height: 1.6; color: var(--color-neutral-700); margin: 0; }
-
 /* — elsewhere — */
 #elsewhere .elsewhere-body { display: flex; flex-direction: column; gap: 22px; }
 #elsewhere p { font-size: 18px; line-height: 1.6; max-width: 54ch; margin: 0; text-wrap: pretty; }
