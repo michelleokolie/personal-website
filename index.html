@@ -5,116 +5,202 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michelle Okolie</title>
 <meta name="description" content="Michelle Okolie, computer science student, teaching assistant, and builder in Winnipeg.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body>
 <div class="site">
 
   <nav data-nav aria-label="Primary">
-    <div class="nav-top">
-      <a href="#top" data-navbrand class="nav-brand">Michelle<br>Okolie</a>
-      <div class="nav-links">
-        <a href="#about" data-navlink="about">About</a>
-        <a href="#work" data-navlink="work">Work</a>
-        <a href="#experience" data-navlink="experience">Experience</a>
-        <a href="#now" data-navlink="now">Now</a>
-        <a href="#elsewhere" data-navlink="elsewhere">Elsewhere</a>
-        <a href="#contact" data-navlink="contact">Contact</a>
-      </div>
+    <a href="#top" data-navbrand class="nav-brand">Michelle<br>Okolie</a>
+    <div class="nav-links">
+      <a href="#about" data-navlink="about">About</a>
+      <a href="#education" data-navlink="education">Education</a>
+      <a href="#experience" data-navlink="experience">Experience</a>
+      <a href="#projects" data-navlink="projects">Projects</a>
+      <a href="#leadership" data-navlink="leadership">Leadership</a>
+      <a href="#skills" data-navlink="skills">Skills</a>
+      <a href="#elsewhere" data-navlink="elsewhere">Elsewhere</a>
+      <a href="#contact" data-navlink="contact">Contact</a>
     </div>
-    <div data-navfoot class="nav-foot">49.89&deg; N<br>97.14&deg; W</div>
   </nav>
 
   <header id="top">
     <div class="hero-meta">
-      <span>Winnipeg</span><span>University of Manitoba</span><span>Open to summer 2027</span>
+      <span>Computer Science &middot; University of Manitoba</span>
+      <span>Winnipeg</span>
+      <span>Seeking Summer 2027 internships</span>
     </div>
-    <h1 class="hero-name">Michelle<br>Okolie</h1>
-    <p class="hero-role">Computer science student, teaching assistant, and builder.</p>
-    <p class="hero-blurb">I taught myself to build websites during covid and never really stopped. Now I study computer science, grade for the department, and build things I wish already existed.</p>
+    <div class="hero-main">
+      <h1 class="hero-name"><span>Michelle</span><span>Okolie</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-role">Computer science student, teaching assistant, and builder.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">See my work</a>
+          <a class="btn btn-secondary" href="https://github.com/michelleokolie/" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/michelleokolie/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main>
 
-    <section id="about" class="section" data-reveal>
+    <section id="about" class="section">
       <h2>About</h2>
-      <div class="copy">
-        <p class="lede">I got into technology as a kid, long before it was a subject anyone was going to grade me on.</p>
-        <p>I like theory and math more than most people do, especially once it's not for a grade. I like building more than that. I like teaching most of all. There's nothing like watching a hard idea stop being hard for someone. I've been doing it for two years now, helping 100+ students debug their way through Java and Python.</p>
-        <p>I want to build things that matter.</p>
+      <div class="about-copy">
+        <p class="about-lead">I got into technology as a kid and taught myself to build websites during covid. I've been building ever since.</p>
+        <p>I study computer science at the University of Manitoba, where I also work as a teaching assistant. I'm drawn to theory and math, to building tools that solve real problems, and to teaching.</p>
       </div>
     </section>
 
-    <section id="work" class="section" data-reveal>
-      <h2>Work</h2>
-      <div class="work-list">
-
-        <article class="work-item">
-          <h3>Kon</h3>
-          <div class="work-kicker">Real-time status sharing &middot; TypeScript, React Native, Expo, Supabase</div>
-          <p>My friends and I kept losing touch over the summer because nobody wanted to be the one to ask if someone was free. Kon shares your availability automatically through presets and a short note, so hanging out stops taking a negotiation.</p>
-          <p>Persistent auth sessions and auth-state monitoring on Supabase, plus a relational friend-request system with pending and accepted states and constraints that block duplicate or self-initiated connections.</p>
-        </article>
-
-        <article class="work-item">
-          <h3>Frostbyte</h3>
-          <div class="work-kicker">Crisis response &amp; triage &middot; Most impactful project, UWinnipeg Hacks</div>
-          <p>Winnipeg has a serious homelessness problem, and the winters here make it worse. Frostbyte handles emergency triage and shelter connectivity. Built with a team of five, and awarded Most Impactful Project at UWinnipeg Hacks.</p>
-          <p>An SOS feature on Expo's SMS API lets someone broadcast a distress signal and their location to preset emergency contacts.</p>
-        </article>
-
-        <article class="work-item">
-          <h3>CSSA</h3>
-          <div class="work-kicker">Director of events &middot; 950+ student program</div>
-          <p>Event strategy for the UM Computer Science Students' Association across four degree streams: an annual Capture the Flag competition and Game Jam, recurring workshops and socials, and a professor appreciation awards show.</p>
-        </article>
-
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="entries">
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">University of Manitoba</span><span class="entry-org">B.C.Sc. Honours, Computer Science</span></div>
+            <div class="entry-dates">Sep 2023 &ndash; May 2028</div>
+          </div>
+          <dl class="facts">
+            <dt>Awards</dt>
+            <dd>Dean's Honour List, Undergraduate Research Awards, UM Hogg Centennial Entrance Scholarship</dd>
+            <dt>Coursework</dt>
+            <dd>Data Structures &amp; Algorithms, Software Engineering, Databases: Concepts and Usage, Operating Systems</dd>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <section id="experience" class="section" data-reveal>
+    <section id="experience" class="section">
       <h2>Experience</h2>
-      <div class="exp-list">
-        <div class="exp-row">
-          <div><span class="exp-role">B.C.Sc. Honours, Computer Science</span> <span class="exp-org">University of Manitoba</span></div>
-          <div class="exp-dates">Sep 2023 &ndash; May 2028</div>
+      <div class="entries">
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">Software Developer Intern</span><span class="entry-org">Manitoba Hydro</span></div>
+            <div class="entry-dates">May 2026 &ndash; Aug 2026</div>
+          </div>
+          <ul>
+            <li>Engineered a WPF C# (MVVM) desktop application to interface with Active Directory and file shares, reducing a 45-minute manual reporting process across multiple systems to under 60 seconds.</li>
+            <li>Automated analysis of backlogged network drive requests using Python, Selenium and pandas, streamlining a 30+ minute manual workflow by surfacing duplication patterns and request frequency.</li>
+          </ul>
         </div>
-        <div class="exp-row">
-          <div><span class="exp-role">Software Developer Intern</span> <span class="exp-org">Manitoba Hydro</span></div>
-          <div class="exp-dates">May 2026 &ndash; Aug 2026</div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">Teaching Assistant &amp; Grader</span><span class="entry-org">University of Manitoba</span></div>
+            <div class="entry-dates">Sep 2024 &ndash; Present</div>
+          </div>
+          <ul>
+            <li>Built a full-stack autograder (Java, Python, FastAPI) combining a compile-and-test harness, AST-based static analysis and a locally hosted LLM (Ollama) code review in a Linux environment, saving 20+ hours of manual grading.</li>
+            <li>Guided 90+ students through debugging, control flow and algorithmic problem-solving in Java and Python by translating technical concepts into easy-to-understand ideas.</li>
+          </ul>
         </div>
-        <div class="exp-row">
-          <div><span class="exp-role">Teaching Assistant &amp; Grader</span> <span class="exp-org">University of Manitoba</span></div>
-          <div class="exp-dates">Sep 2024 &ndash; now</div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">Undergraduate Research Assistant</span><span class="entry-org">University of Manitoba</span></div>
+            <div class="entry-dates">May 2024 &ndash; Aug 2024</div>
+          </div>
+          <ul>
+            <li>Implemented recording and audio signal analysis programs in Java and Python to capture, export and visualize audio waveforms for speech recognition tests.</li>
+            <li>Built Java-based audio modules for the SOTA social robot, using speech synthesis libraries and APIs to generate speech and synchronize playback with the robot's native CPlayWave library.</li>
+          </ul>
         </div>
-        <div class="exp-row">
-          <div><span class="exp-role">Undergraduate Research Assistant</span> <span class="exp-org">University of Manitoba</span></div>
-          <div class="exp-dates">May 2024 &ndash; Aug 2024</div>
+
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="entries">
+
+        <div class="entry">
+          <div class="entry-heading"><span class="entry-title">Kon</span><span class="entry-org">Real-time status sharing app</span></div>
+          <div class="entry-tech">TypeScript &middot; React Native &middot; Expo &middot; Supabase</div>
+          <ul>
+            <li>Built a passive status-sharing app for broadcasting real-time availability to close friends via presets and context notes, after busy schedules made it hard to stay in touch over the summer.</li>
+            <li>Implemented persistent auth sessions, auth-state monitoring and automatic sign-in redirects using Supabase.</li>
+            <li>Designed a relational friend-request system with pending and accepted states and database constraints preventing duplicate or self-initiated connections.</li>
+          </ul>
         </div>
-        <div class="exp-row">
-          <div><span class="exp-role">Mentee, AWS She Builds</span> <span class="exp-org">Amazon Web Services</span></div>
-          <div class="exp-dates">Aug 2026 &ndash; now</div>
+
+        <div class="entry">
+          <div class="entry-heading"><span class="entry-title">Frostbyte</span><span class="entry-org">Crisis response &amp; emergency triage app</span></div>
+          <div class="entry-tech">TypeScript &middot; React Native &middot; Expo &middot; Node.js</div>
+          <ul>
+            <li>Awarded Most Impactful Project at UWinnipeg Hacks (team of 5) for a crisis response app focused on emergency triage and shelter connectivity, inspired by Winnipeg's homelessness crisis and harsh winters.</li>
+            <li>Engineered an SOS SMS feature using Expo's SMS API, allowing users to broadcast distress signals and location data to preset emergency contacts.</li>
+          </ul>
         </div>
-        <div class="skills">
-          <span class="tag tag-neutral">Java</span><span class="tag tag-neutral">Python</span><span class="tag tag-neutral">TypeScript</span><span class="tag tag-neutral">JavaScript</span><span class="tag tag-neutral">C/C++</span><span class="tag tag-neutral">SQL</span><span class="tag tag-neutral">React Native</span><span class="tag tag-neutral">Next.js</span><span class="tag tag-neutral">Node.js</span><span class="tag tag-neutral">Git</span><span class="tag tag-neutral">Unix/Linux</span><span class="tag tag-neutral">AWS</span><span class="tag tag-neutral">Supabase</span><span class="tag tag-neutral">Selenium</span><span class="tag tag-neutral">Ollama</span>
+
+        <div class="entry">
+          <div class="entry-heading"><span class="entry-title">Visual Course Schedule Planner</span><span class="entry-org">Chrome extension</span></div>
+          <div class="entry-tech">JavaScript &middot; TypeScript &middot; Firebase</div>
+          <ul>
+            <li>Built and shipped a browser extension for visual course-schedule planning, reaching 20+ installs through organic student word of mouth.</li>
+            <li>Engineered Firebase-backed social scheduling features, including shareable join codes, friend overlays and real-time overlap detection, alongside course browsing and exportable schedules.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="leadership" class="section">
+      <h2>Leadership</h2>
+      <div class="entries">
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">Director of Events</span><span class="entry-org">Computer Science Students' Association</span></div>
+            <div class="entry-dates">Apr 2026 &ndash; Present</div>
+          </div>
+          <ul>
+            <li>Directing event strategy for the UM CSSA, serving a Computer Science program of 950+ students across four degree streams.</li>
+            <li>Planning the association's flagship events, including an annual Capture the Flag competition and Game Jam, alongside recurring workshops, community socials and a professor appreciation awards show.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-heading"><span class="entry-title">Mentee</span><span class="entry-org">AWS She Builds Mentorship Program</span></div>
+            <div class="entry-dates">Aug 2026 &ndash; Present</div>
+          </div>
+          <ul>
+            <li>Selected for a competitive AWS cloud mentorship initiative focused on cloud architecture, technical skill development and industry networking.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <span class="label">Languages &amp; frameworks</span>
+          <div class="tags"><span class="tag tag-neutral">Java</span><span class="tag tag-neutral">Python</span><span class="tag tag-neutral">TypeScript</span><span class="tag tag-neutral">JavaScript</span><span class="tag tag-neutral">C/C++</span><span class="tag tag-neutral">SQL</span><span class="tag tag-neutral">HTML/CSS</span><span class="tag tag-neutral">React Native</span><span class="tag tag-neutral">Next.js</span><span class="tag tag-neutral">Node.js</span></div>
+        </div>
+        <div class="skill-group">
+          <span class="label">Developer tools &amp; infrastructure</span>
+          <div class="tags"><span class="tag tag-neutral">Git</span><span class="tag tag-neutral">Unix/Linux</span><span class="tag tag-neutral">Supabase</span><span class="tag tag-neutral">AWS</span><span class="tag tag-neutral">Selenium</span><span class="tag tag-neutral">Android Studio</span><span class="tag tag-neutral">Expo</span><span class="tag tag-neutral">Ollama</span></div>
+        </div>
+        <div class="skill-group">
+          <span class="label">Concepts &amp; architecture</span>
+          <div class="tags"><span class="tag tag-neutral">REST APIs</span><span class="tag tag-neutral">Relational database design</span><span class="tag tag-neutral">Data structures &amp; algorithms</span><span class="tag tag-neutral">Full-stack development</span></div>
         </div>
       </div>
     </section>
 
-    <section id="now" class="section" data-reveal>
-      <h2>Now</h2>
-      <div class="now-body">
-        <p class="now-headline">Looking for summer 2027 internships, and building Kon in the meantime.</p>
-      </div>
-    </section>
-
-    <section id="elsewhere" class="section" data-reveal>
+    <!-- Add the `hidden` attribute to this section to take Elsewhere off the page (the nav link hides with it). -->
+    <section id="elsewhere" class="section">
       <h2>Elsewhere</h2>
       <div class="elsewhere-body">
-        <p>This year, off the keyboard: snowboarding at Asessippi, horse riding at Falcon Lake, and climbing Machu Picchu and Huayna Picchu in Peru.</p>
+        <p>Snowboarding at Asessippi, horse riding at Falcon Lake, and climbing Machu Picchu and Huayna Picchu in Peru.</p>
         <div class="travel-grid">
           <div class="duotone"><img src="assets/img/asessippi.jpg" alt="Snowboarding at Asessippi"></div>
           <div class="duotone"><img src="assets/img/falcon-lake.jpg" alt="Horse riding at Falcon Lake"></div>
@@ -123,20 +209,22 @@
       </div>
     </section>
 
-    <section id="contact" data-reveal>
+    <section id="contact" class="section">
       <h2>Contact</h2>
-      <p class="contact-headline">If you're building something that helps people, I'd like to hear about it.</p>
-      <a class="contact-email" href="mailto:michelleokolie11@gmail.com">michelleokolie11@gmail.com</a>
-      <div class="contact-actions">
-        <a class="btn btn-primary" href="assets/MichelleOkolieResume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a class="btn btn-secondary" href="https://github.com/michelleokolie/" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/michelleokolie/" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="contact-body">
+        <p class="contact-statement">Currently seeking Summer 2027 software development internships. I'd be glad to hear from you.</p>
+        <a class="contact-email" href="mailto:michelleokolie11@gmail.com">michelleokolie11@gmail.com</a>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="assets/MichelleOkolieResume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a class="btn btn-secondary" href="https://github.com/michelleokolie/" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/michelleokolie/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="site-foot">Michelle Okolie &middot; Winnipeg &middot; <span data-year></span></div>
       </div>
-      <div class="site-foot">Michelle Okolie &middot; Winnipeg &middot; <span data-year></span></div>
     </section>
 
   </main>
 </div>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

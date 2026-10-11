@@ -1,41 +1,39 @@
-# michelleokolie.github.io
+# michelleokolie.ca
 
-Michelle Okolie's personal site — a one-page site built with plain HTML/CSS/JS (no build step, no framework), ready to serve as-is from GitHub Pages.
+Michelle Okolie's personal site: a one-page site in plain HTML/CSS/JS (no build step, no framework).
 
 ## Structure
 
 ```
-index.html          the whole page
-css/styles.css       design tokens + layout (Industry design system: steel-blue, Barlow Condensed/Barlow)
-js/main.js           scroll-spy nav + reveal-on-scroll animation
+index.html            the whole page
+css/styles.css        design tokens + layout (Industry design system: steel-blue, Barlow Condensed/Barlow)
+js/main.js            scroll-spy nav + footer year
+favicon.svg           "MO" monogram
 assets/
   MichelleOkolieResume.pdf
-  img/                travel photos go here (see below)
+  img/                travel photos for the Elsewhere section
 ```
 
-## Deploying to GitHub Pages
+Sections, in order: About, Education, Experience, Projects, Leadership, Skills, Elsewhere, Contact. The nav is fixed on the left on desktop and collapses to a top bar below 860px.
 
-1. Push this repo to GitHub.
-2. In the repo's Settings → Pages, set the source to the `main` branch, root folder.
-3. The site serves at `https://<username>.github.io/<repo>/` (or the repo's custom domain, if configured). `.nojekyll` is already present so GitHub doesn't run the Jekyll build step.
+## Running locally
 
-No other setup is required — there's nothing to install or compile.
+Any static file server works, for example:
 
-## Travel photos ("Elsewhere" section)
+```
+python -m http.server 4173
+```
 
-The three travel photos (Asessippi, Falcon Lake, Peru) are still placeholders in `index.html` — labeled dashed boxes, not real images. To drop a photo in:
+then open http://localhost:4173.
 
-1. Add the image file to `assets/img/` (e.g. `assets/img/asessippi.jpg`).
-2. In `index.html`, replace the matching placeholder:
-   ```html
-   <div class="photo-slot-wrap"><div class="photo-slot">Asessippi</div></div>
-   ```
-   with:
-   ```html
-   <div class="duotone"><img src="assets/img/asessippi.jpg" alt="Snowboarding at Asessippi"></div>
-   ```
-   The `.duotone` class applies the design system's steel-tinted photo treatment automatically.
+## Deploying
 
-## Design source
+Hosted on Cloudflare (Workers & Pages) and connected to this GitHub repo. Every push to `main` redeploys automatically; there is no build command, and the output directory is the repo root. The custom domain is attached in the project's Domains tab.
 
-This was implemented from a Claude Design export — the original `.dc.html` prototypes, chat transcript, and design-system tokens are kept for reference in [`design-export/`](./design-export).
+If a CSS or JS change doesn't show up in a browser that has visited before, bump the `?v=` number on the `styles.css` / `main.js` references in `index.html`.
+
+## Editing notes
+
+- **Elsewhere photos**: swap the images in `assets/img/` (`asessippi.jpg`, `falcon-lake.jpg`, `peru.jpg`). They are shown in natural color, cropped to a 220px-tall tile.
+- **Hide Elsewhere**: add the `hidden` attribute to `<section id="elsewhere">`. The nav link hides with it.
+- **Footer year** is filled in by `js/main.js`, so it doesn't need updating.
