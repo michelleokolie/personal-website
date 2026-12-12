@@ -238,6 +238,12 @@ main {
     overflow-x: auto; scrollbar-width: none;
   }
   .nav-links::-webkit-scrollbar { display: none; }
+  /* fade the edges that have more links past them, so the row reads as scrollable */
+  .nav-links { --fade-l: 0px; --fade-r: 0px; padding-right: 2px;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent);
+            mask-image: linear-gradient(to right, transparent, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent); }
+  .nav-links.more-left { --fade-l: 36px; }
+  .nav-links.more-right { --fade-r: 56px; }
 
   header#top { padding-top: 96px; padding-right: 24px; }
   main { padding-right: 24px; }

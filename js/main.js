@@ -79,8 +79,24 @@
     if (target) target.textContent = new Date().getFullYear();
   }
 
+  // Mobile top bar: fade whichever edge of the link row has more links past it.
+  function initNavFade() {
+    var row = document.querySelector('.nav-links');
+    if (!row) return;
+    function update() {
+      var max = row.scrollWidth - row.clientWidth;
+      row.classList.toggle('more-left', row.scrollLeft > 2);
+      row.classList.toggle('more-right', row.scrollLeft < max - 2);
+    }
+    row.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    update();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initNavSpy();
+    initNavFade();
     initYear();
   });
 })();
