@@ -260,8 +260,4 @@ main {
   /* name spans the full width of the screen */
   .hero-name { font-size: 25.5vw; line-height: .84; }
   .hero-main { gap: 28px; }
-  /* iOS Safari's floating toolbar sits below the "full screen" height, so the
-     hero stopped short and the paper page showed under it. Extend the steel
-     past it; the extra bottom padding keeps the buttons where they were. */
-  header#top { min-height: calc(100lvh + 64px); padding-bottom: calc(48px + 64px); }
 }
