@@ -104,6 +104,7 @@ nav[data-nav] {
 header#top {
   background: var(--color-accent-900); color: #f2f2f3;
   min-height: 100vh;
+  min-height: 100lvh; /* full screen height on mobile, even under the browser's toolbar */
   padding: 34px 5vw 48px var(--content-pad-left);
   display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
   overflow: hidden;
@@ -250,4 +251,7 @@ main {
   .facts { grid-template-columns: 1fr; gap: 2px; }
   .facts dd { margin-bottom: 8px; }
   .hero-actions { flex-shrink: 1; }
+  /* name spans the full width of the screen */
+  .hero-name { font-size: 25.5vw; line-height: .84; }
+  .hero-main { gap: 28px; }
 }
